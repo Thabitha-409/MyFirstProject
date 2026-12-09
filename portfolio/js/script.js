@@ -25,8 +25,7 @@ const skills = [
     "CSS",
     "JavaScript",
     "Python",
-    "C Programming",
-    "Communication"
+    "C Programming"
 ];
 const skillsList = document.getElementById("skillsList");
 skills.forEach(function (skill) {
@@ -34,26 +33,7 @@ skills.forEach(function (skill) {
     li.textContent = skill;
     skillsList.appendChild(li);
 });
-const projects = [
-    {
-        title: "Personal Portfolio",
-        description: "A website about my education, skills and projects.",
-        image: "images/project1.jpg",
-        link: "https://github.com/"
-    },
-    {
-        title: "Web Design Project",
-        description: "A simple responsive website using HTML and CSS.",
-        image: "images/project2.jpg",
-        link: "https://github.com/"
-    },
-    {
-        title: "JavaScript Project",
-        description: "A small project created using JavaScript.",
-        image: "images/project3.jpg",
-        link: "https://github.com/"
-    }
-];
+
 const projectsList = document.getElementById("projectsList");
 projects.forEach(function (project) {
     const article = document.createElement("article");
